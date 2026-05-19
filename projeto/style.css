@@ -1,0 +1,272 @@
+/* RESET */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+  }
+  
+  /* CONFIGURAÇÕES GERAIS */
+  html {
+    scroll-behavior: smooth;
+  }
+  
+  body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #1a1a1a;
+    color: #eeeeee;
+    line-height: 1.6;
+  }
+  
+  img {
+    max-width: 100%;
+    display: block;
+  }
+  
+  a {
+    text-decoration: none;
+    color: inherit;
+  }
+  
+  .container {
+    width: 90%;
+    max-width: 1100px;
+    margin: 0 auto;
+  }
+  
+  /* HEADER */
+  .topo {
+    background-color: #111;
+    border-bottom: 1px solid #eeeeee;
+    padding: 20px 0;
+  
+    position: sticky;
+    top: 0;
+    z-index: 100;
+  }
+  
+  .topo .container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+  
+  .logo {
+    font-size: 24px;
+    font-weight: bold;
+  }
+  
+  .menu {
+    display: flex;
+    gap: 24px;
+  }
+  
+  .menu a {
+    color: #a6a6a6;
+    transition: 0.3s;
+  }
+  
+  .menu a:hover {
+    color: #000;
+  }
+  
+  /* BANNER */
+  .banner {
+    padding: 90px 0;
+  }
+  
+  .banner-conteudo {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    gap: 40px;
+  }
+  
+  .banner-texto h2 {
+    font-size: 42px;
+    line-height: 1.2;
+    margin-bottom: 20px;
+  }
+  
+  .banner-texto p {
+    background-color: #111;
+    color: #a6a6a6;
+    font-size: 18px;
+    margin-bottom: 30px;
+    border-radius: 10%;
+  }
+  
+  /* BOTÃO */
+  .botao {
+    display: inline-block;
+    background-color: #111;
+    color: #ffffff;
+  
+    padding: 14px 28px;
+    border-radius: 8px;
+  
+    transition: 0.3s;
+  }
+  
+  .botao:hover {
+    background-color: #a6a6a6;
+    transform: translateY(-2px);
+  }
+  
+  /* SEÇÕES */
+  .secao {
+    padding: 80px 0;
+  }
+  
+  .fundo-claro {
+    background-color: #1a1a1a;
+  }
+  
+  /* SOBRE */
+  .sobre {
+    background-color: #111;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    gap: 40px;
+  }
+  
+  /* TÍTULOS */
+  .sobre h2,
+  .produto h2,
+  .contato h2 {
+    font-size: 32px;
+    margin-bottom: 16px;
+  }
+  
+  .sobre p,
+  .produto p,
+  .contato p {
+    color: #a6a6a6;
+    font-size: 17px;
+  }
+  
+  /* BENEFÍCIOS */
+  .titulo-central {
+    text-align: center;
+    font-size: 32px;
+    margin-bottom: 40px;
+  }
+  
+  .cards {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+  }
+  
+  .card {
+    background-color: #111;
+    padding: 30px;
+    border-radius: 12px;
+  
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.05);
+  
+    transition: 0.3s;
+  }
+  
+  .card:hover {
+    transform: translateY(-5px);
+  }
+  
+  .card h3 {
+    margin-bottom: 12px;
+    font-size: 22px;
+  }
+  
+  .card p {
+    color: #fffefe;
+  }
+  
+  /* PRODUTO */
+  .produto-conteudo {
+    background-color: #111;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    gap: 40px;
+  }
+  
+  /* CONTATO */
+  .contato {
+    background-color: #111;
+    color: #ffffff;
+    text-align: center;
+  }
+  
+  .contato p {
+    color: #dddddd;
+    margin-bottom: 25px;
+  }
+  
+  .contato .botao {
+    background-color: #ffffff;
+    color: #111;
+  }
+  
+  .contato .botao:hover {
+    background-color: #dddddd;
+  }
+  
+  /* RODAPÉ */
+  .rodape {
+    background-color: #000;
+    color: #ffffff;
+  
+    text-align: center;
+    padding: 20px;
+  
+    font-size: 14px;
+  }
+  
+  /* ========================= */
+  /* ANIMAÇÃO COM JAVASCRIPT */
+  /* ========================= */
+  
+  .animar {
+    opacity: 0;
+    transform: translateY(40px);
+  
+    transition:
+      opacity 0.8s ease,
+      transform 0.8s ease;
+  }
+  
+  .animar.mostrar {
+    opacity: 1;
+    transform: translateY(0);
+  }
+  
+  /* RESPONSIVO */
+  @media (max-width: 768px) {
+  
+    .topo .container {
+      flex-direction: column;
+      gap: 15px;
+    }
+  
+    .menu {
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 15px;
+    }
+  
+    .banner-conteudo,
+    .sobre,
+    .produto-conteudo {
+      grid-template-columns: 1fr;
+      text-align: center;
+    }
+  
+    .banner-texto h2 {
+      font-size: 32px;
+    }
+  
+    .cards {
+      grid-template-columns: 1fr;
+    }
+  
+  }
